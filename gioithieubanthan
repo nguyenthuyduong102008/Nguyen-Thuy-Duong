@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nguyễn Thùy Dương | Giới thiệu bản thân</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #fde2ff, #e0f7fa);
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+
+        section {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        }
+
+        section h2 {
+            color: #b155c7;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin: 8px 0;
+        }
+
+        a {
+            color: #8e44ad;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .skills span, .hobbies span {
+            display: inline-block;
+            background: #f3d9ff;
+            padding: 8px 14px;
+            border-radius: 20px;
+            margin: 6px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Trang Home -->
+    <header>
+        <h1>Xin chào, mình là Nguyễn Thùy Dương 👋</h1>
+        <p>Học sinh lớp 12A3 – Trường THPT Nhân Chính, Hà Nội</p>
+    </header>
+
+    <!-- Giới thiệu -->
+    <section>
+        <h2>🌸 Giới thiệu bản thân</h2>
+        <p>
+            Mình tên là <strong>Nguyễn Thùy Dương</strong>, hiện đang là học sinh lớp <strong>12A3</strong> 
+            tại <strong>THPT Nhân Chính</strong>.
+            Mình là người hòa đồng, chăm chỉ và luôn cố gắng học hỏi để phát triển bản thân mỗi ngày.
+        </p>
+        <p>
+            📍 Hiện đang sinh sống và học tập tại 
+            <a href="https://vinwonders.com/vi/wonderpedia/news/gioi-thieu-ve-ha-noi/" target="_blank">
+                Hà Nội
+            </a>.
+        </p>
+    </section>
+
+    <!-- Học tập & Kỹ năng -->
+    <section>
+        <h2>📚 Học tập & Kỹ năng</h2>
+        <ul>
+            <li>Hoàn thành tốt chương trình THPT</li>
+            <li>Có tinh thần tự học và kỷ luật</li>
+        </ul>
+        <div class="skills">
+            <span>📖 Học tập</span>
+            <span>💬 Giao tiếp</span>
+            <span>💻 Tin học cơ bản</span>
+            <span>🎨 Sáng tạo</span>
+        </div>
+    </section>
+
+    <!-- Sở thích -->
+    <section>
+        <h2>🎵 Sở thích</h2>
+        <div class="hobbies">
+            <span>🎧 Nghe nhạc</span>
+            <span>📷 Chụp ảnh</span>
+            <span>📖 Đọc sách</span>
+            <span>🌸 Khám phá Hà Nội</span>
+        </div>
+    </section>
+
+    <!-- Liên hệ -->
+    <section>
+        <h2>📞 Liên hệ</h2>
+        <p>
+            Nếu bạn muốn liên hệ với mình, vui lòng gọi hoặc nhắn qua số điện thoại bên dưới:
+        </p>
+        <p>
+            📱 <strong>0862 101 822</strong>
+        </p>
+    </section>
+
+    <footer>
+        © 2025 | Website cá nhân của Nguyễn Thùy Dương
+    </footer>
+
+</body>
+</html>
